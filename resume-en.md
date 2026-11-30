@@ -11,15 +11,14 @@ Aerospace program management, satellite communications, cybersecurity communitie
 
 ## Summary
 
-Experience across space missions, satellite communications, cybersecurity communities, and cross-disciplinary program management.
-At the Taiwan Space Agency (formerly NSPO), worked on CubeSat programs with responsibility for mission lifecycle planning, schedules, technical coordination, systems integration, and cross-team collaboration.
+At the Taiwan Space Agency (formerly NSPO), I managed schedules and lifecycle planning for CubeSat programs and contributed to technical discussions, systems integration and cross-team coordination.
 
-Founded Starwish Technology to develop projects in satellite technology, education services, and the space industry. Also involved in HITCON CMT, SITCON, Hsinchu youth advisory work, international exchange, and digital resilience training.
+I founded Starwish Technology to develop projects in satellite technology, education and the space industry. I served as general coordinator for HITCON CMT and SITCON and took part in Hsinchu youth advisory work, international exchange and digital resilience training.
 
 ## Work Experience
 
 - 2022.12–2026.06｜Taiwan Space Agency (formerly NSPO)｜Technical program manager, CubeSat Program Office｜Owned mission schedules, lifecycle planning, technical discussions, and cross-team coordination.
-- 2020–｜Starwish Technology Co., Ltd.｜Founder｜Continuing to operate services and projects in space education, satellite technology, radio, IoT, and cybersecurity education.
+- 2020.08–｜Starwish Technology Co., Ltd.｜Founder｜Develop services and projects in space education, satellite technology, radio, IoT and cybersecurity education.
 - 2020–2021｜Star Capital｜Education industry research intern｜Conducted education-industry evaluation, stakeholder interviews, market analysis, and project reporting.
 - 2020｜National Space Organization｜Project intern｜Designed and managed an embedded-systems project for a 6U CubeSat, including program management and final reporting.
 - 2018.03–2018.07｜Azuro Republic｜Fashion jewelry brand intern｜Supported digital traffic, Pinterest content, and OEM / ODM business development.
@@ -55,9 +54,9 @@ Founded Starwish Technology to develop projects in satellite technology, educati
 
 ### 6U CubeSat Embedded-System University Project
 
-**My contribution:** Developed the 6U CubeSat embedded-system mode design as a university project, covering state machines, operating modes, functional management, requirements clarification, and program management.
+During the university project, I contributed to the 6U CubeSat’s embedded-system mode design, including state machines, operating modes, function management, requirements and program management.
 
-**Subsequent development:** I participated in the university project at that stage. The project later became ONGLAISAT, developed further by other professors over the following years. The mission received the 2026 AIAA Small Satellite Mission of the Year Award. [Official award announcement](https://arkedgespace.com/en/news/2026-08-28_ssmoty)
+Other professors continued the work, which later became ONGLAISAT.
 
 ### Other Projects & Research
 

@@ -1,19 +1,19 @@
 /* A complete, readable record; paired with the concise personal homepage. */
 :root {
-    --bg: #f8f7f4;
-    --text: #242622;
-    --muted: #666961;
-    --accent: #9b4936;
-    --line: #d8d9d1;
-    --sans: "Avenir Next", Avenir, "PingFang TC", "Microsoft JhengHei", sans-serif;
-    --serif: "Iowan Old Style", Baskerville, "Songti TC", Georgia, serif;
+    --bg: #f7f5ee;
+    --text: #172d2a;
+    --muted: #465c56;
+    --accent: #8a4228;
+    --line: #c7cfc3;
+    --sans: "Avenir Next", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
     color-scheme: light;
 }
 
 * { box-sizing: border-box; }
 html { text-size-adjust: 100%; scroll-padding-top: 24px; }
-body { margin: 0; color: var(--text); background: var(--bg); font-family: var(--sans); font-size: 15px; line-height: 1.8; -webkit-font-smoothing: antialiased; }
-::selection { background: #e7d5ce; }
+body { margin: 0; border-top: 4px solid var(--text); color: var(--text); background: var(--bg); font-family: var(--sans); font-size: 15px; line-height: 1.8; -webkit-font-smoothing: antialiased; }
+::selection { background: #ecd8c1; }
 a { color: var(--accent); text-underline-offset: 0.2em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
 a:hover { text-decoration: none; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
@@ -21,9 +21,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .skip-link { position: fixed; top: -100px; left: 20px; z-index: 10; padding: 10px 16px; background: var(--text); color: white; }
 .skip-link:focus { top: 12px; }
 .resume-header, .resume-main, .resume-footer { width: min(1120px, calc(100% - 96px)); margin-inline: auto; }
-.resume-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 104px; border-bottom: 1px solid var(--line); }
-.resume-home { color: var(--text); font-size: 17px; font-weight: 650; text-decoration: none; letter-spacing: -0.025em; }
-.resume-home span { margin-left: 5px; font-size: 12px; font-weight: 400; letter-spacing: 0.05em; }
+.resume-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 80px; border-bottom: 1px solid var(--line); }
+.resume-home { color: var(--text); font-family: var(--serif); font-size: 23px; font-weight: 600; text-decoration: none; letter-spacing: -0.025em; }
+.resume-home span { margin-left: 5px; font-family: var(--sans); font-size: 13px; font-weight: 500; letter-spacing: 0.05em; }
 .resume-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 12px; }
 .resume-nav a { color: var(--text); text-decoration: none; }
 .resume-nav a:hover { color: var(--accent); }
@@ -52,8 +52,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .resume-lede { max-width: 48rem; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.9; }
 .resume-section { margin: 58px 0 0; }
 .resume-section:first-of-type { margin-top: 0; }
-.resume-section > h2 { display: flex; align-items: baseline; gap: 18px; margin: 0 0 25px; color: var(--text); font-size: 23px; font-weight: 500; line-height: 1.45; letter-spacing: -0.015em; }
-.resume-section > h2::before { content: attr(data-section); flex: 0 0 24px; color: var(--accent); font-size: 11px; font-weight: 500; font-variant-numeric: tabular-nums; letter-spacing: 0.03em; }
+.resume-section > h2 { margin: 0 0 25px; color: var(--text); font-size: 24px; font-weight: 600; line-height: 1.45; letter-spacing: -0.015em; }
 .resume-section > h3 { margin: 30px 0 14px; font-size: 16px; font-weight: 600; line-height: 1.7; }
 .resume-section > p { max-width: 52rem; margin: 0 0 14px; line-height: 1.95; }
 .resume-section strong { font-weight: 600; }
@@ -108,8 +107,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     .resume-contact-line { grid-column: 1 / -1; margin: 4px 0 0; gap: 4px 20px; font-size: 11px; }
     .resume-lede { grid-column: 1 / -1; font-size: 14px; }
     .resume-section { margin-top: 42px; }
-    .resume-section > h2 { gap: 10px; margin-bottom: 18px; font-size: 20px; }
-    .resume-section > h2::before { flex-basis: 22px; }
+    .resume-section > h2 { margin-bottom: 18px; font-size: 20px; }
     .resume-section > h3 { font-size: 15px; }
     .resume-section > p { font-size: 14px; }
     .resume-table, .resume-table tbody, .resume-table tr, .resume-table td { display: block; width: 100%; }
@@ -136,7 +134,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 @media print {
     @page { margin: 16mm 15mm; }
     :root { --bg: white; --text: #111; --muted: #444; --accent: #111; --line: #ccc; }
-    body { font-size: 9pt; }
+    body { border: 0; font-size: 9pt; }
     .resume-header, .resume-footer, .resume-context, .skip-link, .resume-fallback { display: none; }
     .resume-main { width: 100%; min-height: 0; margin: 0; padding: 0; }
     .resume-masthead { grid-template-columns: 68px minmax(0, 1fr); gap: 22px; margin-bottom: 24px; padding-bottom: 22px; }
