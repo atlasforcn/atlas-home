@@ -69,6 +69,7 @@ Other professors continued the work, which later became ONGLAISAT.
 
 ### Development, Space & Cross-Disciplinary Competitions
 
+- 2026｜NASA Space Apps Challenge｜Encouragement Award｜—
 - 2025｜Hsinchu Policy Hackathon｜Third place｜Civic incident reporting system combining maps and AI-assisted issue descriptions.
 - 2023｜ETHTaipei｜Gnosis Gold Prize and PSE Special Award｜StatVoting, a zero-knowledge-proof blockchain voting mechanism.
 - 2023｜NASA Space Apps Challenge｜Women in Space Award｜Space-colony construction and management strategy game.

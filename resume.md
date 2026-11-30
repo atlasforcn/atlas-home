@@ -69,6 +69,7 @@ Website: [atlas-home](https://atlasforcn.github.io/atlas-home/)
 
 ### 開發、太空與跨域競賽
 
+- 2026｜NASA 黑客松｜鼓勵獎｜—
 - 2025｜新竹政策黑客松｜第三名｜市民事件回報系統，結合地圖與 AI 問答輔助民眾描述問題。
 - 2023｜ETHTaipei｜Gnosis 金牌、PSE 特別獎｜StatVoting，零知識證明區塊鏈投票機制。
 - 2023｜NASA 黑客松｜女力獎｜太空殖民地建設管理策略遊戲。
