@@ -97,5 +97,6 @@ GitHub Pages 專案位於子路徑，`robots.txt` 只在網域根目錄有效，
 | 社群總召 | [HITCON CMT 2024 官方團隊](https://hitcon.org/2024/CMT/team/)與 [SITCON 2021 官方團隊](https://sitcon.org/2021/team)均列 Atlas 為總召。依本人偏好聚焦籌備與協調，不強調轉線上或觀看數。 |
 | iGEM | 完整履歷改為「iGEM 團隊金牌」，去除容易誤解成 MIT 團隊或學歷的稱呼。[官方結果](https://competition.igem.org/results/2019?tab=medals)列 NCTU_Formosa 金牌；不宣稱唯一冠軍。 |
 | 授課與交流 | 五天工作坊中教授六堂英文課、法國觀察及報告完成狀態，均依使用者履歷，未另加受訓人數或成效。 |
-| 尚待補充佐證 | TEDx 活動名稱／影片、部分競賽獎項及個人分工，可在取得原始資料後補連結；目前依本人履歷記載，未增加成效數字。 |
+| TEDx 演講 | [TEDx Talks 官方影片](https://www.youtube.com/watch?v=3X5ECeZXN1E) 標示活動名稱為 TEDxYouth@IBSH，影片題名為 “You're Either an Astronaut or Just Another Screw in Society”；未增補題名以外的成果主張。 |
+| 尚待補充佐證 | NASA Space Apps 與 iGEM 的個別年份、作品、獎項及本人貢獻待本人補充；目前不依影片中的概述推定個別競賽條目。 |
 | 研究提案與課程 | UMAL 保留為研究／投稿方向；NASA ARSET 為課程完課證明，不描述為 NASA 任職或專業執照。 |

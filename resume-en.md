@@ -20,13 +20,13 @@ I founded Starwish Technology to develop projects in satellite technology, educa
 - 2022.12–2026.06｜Taiwan Space Agency (formerly NSPO)｜Technical program manager, CubeSat Program Office｜Owned mission schedules, lifecycle planning, technical discussions, and cross-team coordination.
 - 2020.08–｜Starwish Technology Co., Ltd.｜Founder｜Develop services and projects in space education, satellite technology, radio, IoT and cybersecurity education.
 - 2020–2021｜Star Capital｜Education industry research intern｜Conducted education-industry evaluation, stakeholder interviews, market analysis, and project reporting.
-- 2020｜National Space Organization｜Project intern｜Designed and managed an embedded-systems project for a 6U CubeSat, including program management and final reporting.
+- 2020｜National Space Organization｜Project intern｜Responsible for software state-machine design and systems engineering management for a 6U CubeSat.
 - 2018.03–2018.07｜Azuro Republic｜Fashion jewelry brand intern｜Supported digital traffic, Pinterest content, and OEM / ODM business development.
 
 ## Talks, Speaking & Hosting
 
 - 2025｜Eswatini Digital Resilience and Cybersecurity Workshop｜Instructor / speaker (English-language delivery)｜Traveled to Eswatini as an instructor and taught six sessions in English during a five-day workshop.
-- 2025｜TEDx｜English speaker｜Shared a talk in English on the theme “I want to become an astronaut.”
+- 2025｜[TEDxYouth@IBSH](https://www.youtube.com/watch?v=3X5ECeZXN1E)｜Speaker｜Presented “You're Either an Astronaut or Just Another Screw in Society.”
 - 2025｜HITCON｜Lightning Talk host｜Hosted the lightning-talk showcase.
 - 2024｜HITCON CMT｜General coordinator｜Hosted the opening, closing, and lightning-talk sessions.
 - 2024｜ISPAC｜Conference advisor｜Supported student rocket propulsion and standardization presentations.
@@ -52,9 +52,9 @@ I founded Starwish Technology to develop projects in satellite technology, educa
 
 ## Projects & Research Directions
 
-### 6U CubeSat Embedded-System University Project
+### 6U CubeSat Software State-Machine Project
 
-During the university project, I contributed to the 6U CubeSat’s embedded-system mode design, including state machines, operating modes, function management, requirements and program management.
+During the university project, I was responsible for software state-machine design and systems engineering management for a 6U CubeSat.
 
 Other professors continued the work, which later became ONGLAISAT.
 
