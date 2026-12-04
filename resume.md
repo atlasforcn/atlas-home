@@ -75,12 +75,12 @@ Website: [atlas-home](https://atlasforcn.github.io/atlas-home/)
 - 2023｜臺灣海洋治理國際研討會｜海洋工程組論文獎第三名（共同作者）｜與蔡秀吉等隊友共同完成 *The Development and Prospect of O-RAN Integrated LEO Satellite Communication System for Marine Vessel*。[論文與作者資料](https://www.researchgate.net/publication/369358314_The_Development_and_Prospect_of_O-RAN_Integrated_LEO_Satellite_Communication_System_for_Marine_Vessel)
 - 2022｜大專優秀青年｜獲選｜因公共服務與社會參與獲選。
 - 2022｜對話機器人設計大賽｜第三名｜LLM 為底的人工智慧陪伴系統。
-- 2022｜NASA Space Apps Challenge｜聯發科 MediaTek Better Future Award｜Seal and Friends 團隊「StarGazer 2022」變星模擬與觀測遊戲。[獲獎公告](https://www.csie.ncku.edu.tw/media/post/files/%E7%8D%B2%E7%8D%8E%E5%85%AC%E5%91%8A.pdf)｜[NASA 專案頁](https://2022.spaceappschallenge.org/challenges/2022-challenges/twinkle-twinkle-little-star/teams/seal-and-friends/)
+- 2022｜NASA Space Apps Challenge｜聯發科 MediaTek Better Future Award｜Seal and Friends 團隊「StarGazer 2022」變星模擬與觀測遊戲；本人負責遊戲設計、規劃與專案管理。[獲獎公告](https://www.csie.ncku.edu.tw/media/post/files/%E7%8D%B2%E7%8D%8E%E5%85%AC%E5%91%8A.pdf)｜[NASA 專案頁](https://2022.spaceappschallenge.org/challenges/2022-challenges/twinkle-twinkle-little-star/teams/seal-and-friends/)
 - 2021｜iCASE 立方衛星設計競賽｜冠軍｜立方衛星重力場探勘任務設計。
 - 2019｜iGEM 國際基因工程競賽｜NCTU_Formosa 團隊金牌｜E. Phoenix，「合成生物學致突變物感測系統」。[官方獎項名單](https://competition.igem.org/results/2019?tab=medals)｜[2019 大會手冊](https://static.igem.org/mediawiki/2019/5/58/2019_booklet.pdf#page=143)
 - 2019｜AIOT 物聯網競賽｜第二名、傑出簡報獎｜智慧停車路樁 RFID 物聯網平台。
 - 2019｜中華電信梅竹黑客松｜第三名｜居家照護穿戴裝置資訊平台。
-- 2019｜NASA Space Apps Challenge｜羽澤光電（WinGlobal）特別獎｜SEAL & FRIENDS 團隊「Webb With We」詹姆斯韋伯太空望遠鏡計畫管理遊戲。[台北場官方獎項](https://2019.spaceappschallenge.org/locations/taipei/)｜[NASA 專案頁](https://2019.spaceappschallenge.org/challenges/stars/and-away/teams/seal-friends/project/)
+- 2019｜NASA Space Apps Challenge｜羽澤光電（WinGlobal）特別獎｜SEAL & FRIENDS 團隊「Webb With We」詹姆斯韋伯太空望遠鏡計畫管理遊戲；本人負責遊戲設計、規劃與專案管理。[台北場官方獎項](https://2019.spaceappschallenge.org/locations/taipei/)｜[NASA 專案頁](https://2019.spaceappschallenge.org/challenges/stars/and-away/teams/seal-friends/project/)
 - 2019｜交大種子基金創業競賽｜複賽獎金十萬元｜區塊鏈數位教育資訊共享平台。
 - 2019｜物聯網黑客松創業競賽｜決賽｜智慧輪椅無障礙使用者交友場域。
 
