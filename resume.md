@@ -69,6 +69,7 @@ Website: [atlas-home](https://atlasforcn.github.io/atlas-home/)
 
 ### 開發、太空與跨域競賽
 
+- 2026｜NASA Space Apps Challenge 高雄場｜鼓勵獎｜Seal and Friends 團隊火星地圖與火星定位系統（依本人提供的作品描述，非正式專案名稱）。[NASA 團隊與挑戰頁](https://www.spaceappschallenge.org/2026/find-a-team/seal-and-friends1/)
 - 2025｜新竹政策黑客松｜第三名｜市民事件回報系統，結合地圖與 AI 問答輔助民眾描述問題。
 - 2023｜ETHTaipei｜Gnosis 金牌、PSE 特別獎｜StatVoting，零知識證明區塊鏈投票機制。
 - 2023｜NASA 黑客松｜女力獎｜太空殖民地建設管理策略遊戲。
@@ -77,6 +78,7 @@ Website: [atlas-home](https://atlasforcn.github.io/atlas-home/)
 - 2022｜對話機器人設計大賽｜第三名｜LLM 為底的人工智慧陪伴系統。
 - 2022｜NASA Space Apps Challenge｜聯發科 MediaTek Better Future Award｜Seal and Friends 團隊「StarGazer 2022」變星模擬與觀測遊戲；本人負責遊戲設計、規劃與專案管理。[獲獎公告](https://www.csie.ncku.edu.tw/media/post/files/%E7%8D%B2%E7%8D%8E%E5%85%AC%E5%91%8A.pdf)｜[NASA 專案頁](https://2022.spaceappschallenge.org/challenges/2022-challenges/twinkle-twinkle-little-star/teams/seal-and-friends/)
 - 2021｜iCASE 立方衛星設計競賽｜冠軍｜立方衛星重力場探勘任務設計。
+- 2020｜NASA Space Apps Challenge｜女力獎｜Space Seal 團隊「PING: MARTAINS」火星通訊遊戲。[NASA 團隊與專案頁](https://2020.spaceappschallenge.org/challenges/connect/can-you-hear-me-now/teams/space-seal/)
 - 2019｜iGEM 國際基因工程競賽｜NCTU_Formosa 團隊金牌｜E. Phoenix，「合成生物學致突變物感測系統」。[官方獎項名單](https://competition.igem.org/results/2019?tab=medals)｜[2019 大會手冊](https://static.igem.org/mediawiki/2019/5/58/2019_booklet.pdf#page=143)
 - 2019｜AIOT 物聯網競賽｜第二名、傑出簡報獎｜智慧停車路樁 RFID 物聯網平台。
 - 2019｜中華電信梅竹黑客松｜第三名｜居家照護穿戴裝置資訊平台。

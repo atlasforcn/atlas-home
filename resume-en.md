@@ -69,6 +69,7 @@ Other professors continued the work, which later became ONGLAISAT.
 
 ### Development, Space & Cross-Disciplinary Competitions
 
+- 2026｜NASA Space Apps Challenge, Kaohsiung｜Encouragement Award｜Seal and Friends’ Mars map and Martian positioning system (owner-provided description, not an official project title). [NASA team and challenge page](https://www.spaceappschallenge.org/2026/find-a-team/seal-and-friends1/)
 - 2025｜Hsinchu Policy Hackathon｜Third place｜Civic incident reporting system combining maps and AI-assisted issue descriptions.
 - 2023｜ETHTaipei｜Gnosis Gold Prize and PSE Special Award｜StatVoting, a zero-knowledge-proof blockchain voting mechanism.
 - 2023｜NASA Space Apps Challenge｜Women in Space Award｜Space-colony construction and management strategy game.
@@ -77,6 +78,7 @@ Other professors continued the work, which later became ONGLAISAT.
 - 2022｜Chatbot Design Competition｜Third place｜LLM-based AI companion system.
 - 2022｜NASA Space Apps Challenge｜MediaTek Better Future Award｜“StarGazer 2022,” a variable-star simulation and observation game by Seal and Friends; personal contributions: game design, planning, and project management. [Official award notice](https://www.csie.ncku.edu.tw/media/post/files/%E7%8D%B2%E7%8D%8E%E5%85%AC%E5%91%8A.pdf)｜[NASA project page](https://2022.spaceappschallenge.org/challenges/2022-challenges/twinkle-twinkle-little-star/teams/seal-and-friends/)
 - 2021｜iCASE CubeSat Design Competition｜Champion｜CubeSat mission design for gravity-field exploration.
+- 2020｜NASA Space Apps Challenge｜女力獎｜Space Seal’s “PING: MARTAINS,” a Mars communications game. [NASA team and project page](https://2020.spaceappschallenge.org/challenges/connect/can-you-hear-me-now/teams/space-seal/)
 - 2019｜International Genetically Engineered Machine Competition (iGEM)｜NCTU_Formosa team gold medal｜E. Phoenix, a synthetic biology-based mutagen sensing system. [Official medal results](https://competition.igem.org/results/2019?tab=medals)｜[2019 Jamboree booklet](https://static.igem.org/mediawiki/2019/5/58/2019_booklet.pdf#page=143)
 - 2019｜AIoT Competition｜Second place and Outstanding Presentation Award｜RFID smart-parking bollard platform.
 - 2019｜Chunghwa Telecom Meichu Hackathon｜Third place｜Information platform for wearable home-care devices.
