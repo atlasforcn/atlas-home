@@ -20,13 +20,13 @@ I founded Starwish Technology to develop projects in satellite technology, educa
 - 2022.12–2026.06｜Taiwan Space Agency (formerly NSPO)｜Technical program manager, CubeSat Program Office｜Owned mission schedules, lifecycle planning, technical discussions, and cross-team coordination.
 - 2020.08–｜Starwish Technology Co., Ltd.｜Founder｜Develop services and projects in space education, satellite technology, radio, IoT and cybersecurity education.
 - 2020–2021｜Star Capital｜Education industry research intern｜Conducted education-industry evaluation, stakeholder interviews, market analysis, and project reporting.
-- 2020｜National Space Organization｜Project intern｜Designed and managed an embedded-systems project for a 6U CubeSat, including program management and final reporting.
+- 2020｜National Space Organization｜Project intern｜Responsible for software state-machine design and systems engineering management for a 6U CubeSat.
 - 2018.03–2018.07｜Azuro Republic｜Fashion jewelry brand intern｜Supported digital traffic, Pinterest content, and OEM / ODM business development.
 
 ## Talks, Speaking & Hosting
 
 - 2025｜Eswatini Digital Resilience and Cybersecurity Workshop｜Instructor / speaker (English-language delivery)｜Traveled to Eswatini as an instructor and taught six sessions in English during a five-day workshop.
-- 2025｜TEDx｜English speaker｜Shared a talk in English on the theme “I want to become an astronaut.”
+- 2025｜[TEDxYouth@IBSH](https://www.youtube.com/watch?v=3X5ECeZXN1E)｜Speaker｜Presented “You're Either an Astronaut or Just Another Screw in Society.”
 - 2025｜HITCON｜Lightning Talk host｜Hosted the lightning-talk showcase.
 - 2024｜HITCON CMT｜General coordinator｜Hosted the opening, closing, and lightning-talk sessions.
 - 2024｜ISPAC｜Conference advisor｜Supported student rocket propulsion and standardization presentations.
@@ -52,9 +52,9 @@ I founded Starwish Technology to develop projects in satellite technology, educa
 
 ## Projects & Research Directions
 
-### 6U CubeSat Embedded-System University Project
+### 6U CubeSat Software State-Machine Project
 
-During the university project, I contributed to the 6U CubeSat’s embedded-system mode design, including state machines, operating modes, function management, requirements and program management.
+During the university project, I was responsible for software state-machine design and systems engineering management for a 6U CubeSat.
 
 Other professors continued the work, which later became ONGLAISAT.
 
@@ -69,20 +69,20 @@ Other professors continued the work, which later became ONGLAISAT.
 
 ### Development, Space & Cross-Disciplinary Competitions
 
-- 2026｜NASA Space Apps Challenge｜Encouragement Award｜—
+- 2026｜NASA Space Apps Challenge, Kaohsiung｜Encouragement Award｜Seal and Friends’ Mars map and Martian positioning system (owner-provided description, not an official project title). [NASA team and challenge page](https://www.spaceappschallenge.org/2026/find-a-team/seal-and-friends1/)
 - 2025｜Hsinchu Policy Hackathon｜Third place｜Civic incident reporting system combining maps and AI-assisted issue descriptions.
 - 2023｜ETHTaipei｜Gnosis Gold Prize and PSE Special Award｜StatVoting, a zero-knowledge-proof blockchain voting mechanism.
 - 2023｜NASA Space Apps Challenge｜Women in Space Award｜Space-colony construction and management strategy game.
 - 2023｜Taiwan International Conference on Ocean Governance｜Third Place, Ocean Engineering Paper Award (co-author)｜Co-authored *The Development and Prospect of O-RAN Integrated LEO Satellite Communication System for Marine Vessel* with Hsiu-Chi Tsai and teammates. [Paper and author record](https://www.researchgate.net/publication/369358314_The_Development_and_Prospect_of_O-RAN_Integrated_LEO_Satellite_Communication_System_for_Marine_Vessel)
 - 2022｜Outstanding College Youth｜Selected recipient｜Recognized for public service and social participation.
 - 2022｜Chatbot Design Competition｜Third place｜LLM-based AI companion system.
-- 2022｜NASA Space Apps Challenge｜MediaTek Special Award｜Variable-star simulation and observation project.
+- 2022｜NASA Space Apps Challenge｜MediaTek Better Future Award｜“StarGazer 2022,” a variable-star simulation and observation game by Seal and Friends; personal contributions: game design, planning, and project management. [Official award notice](https://www.csie.ncku.edu.tw/media/post/files/%E7%8D%B2%E7%8D%8E%E5%85%AC%E5%91%8A.pdf)｜[NASA project page](https://2022.spaceappschallenge.org/challenges/2022-challenges/twinkle-twinkle-little-star/teams/seal-and-friends/)
 - 2021｜iCASE CubeSat Design Competition｜Champion｜CubeSat mission design for gravity-field exploration.
-- 2020｜NASA Space Apps Challenge｜Women in Space Award｜Mars communications and environmental exploration game.
-- 2019｜International Genetically Engineered Machine Competition (iGEM)｜Team gold medal｜E.Phoenix self-destructing-cell radiation detection mechanism. [Official medal results](https://competition.igem.org/results/2019?tab=medals)
+- 2020｜NASA Space Apps Challenge｜女力獎｜Space Seal’s “PING: MARTAINS,” a Mars communications game. [NASA team and project page](https://2020.spaceappschallenge.org/challenges/connect/can-you-hear-me-now/teams/space-seal/)
+- 2019｜International Genetically Engineered Machine Competition (iGEM)｜NCTU_Formosa team gold medal｜E. Phoenix, a synthetic biology-based mutagen sensing system. [Official medal results](https://competition.igem.org/results/2019?tab=medals)｜[2019 Jamboree booklet](https://static.igem.org/mediawiki/2019/5/58/2019_booklet.pdf#page=143)
 - 2019｜AIoT Competition｜Second place and Outstanding Presentation Award｜RFID smart-parking bollard platform.
 - 2019｜Chunghwa Telecom Meichu Hackathon｜Third place｜Information platform for wearable home-care devices.
-- 2019｜NASA Space Apps Challenge｜Yuze Optoelectronics Special Award｜James Webb Space Telescope management game.
+- 2019｜NASA Space Apps Challenge｜WinGlobal (羽澤光電) Special Award｜“Webb With We,” a James Webb Space Telescope project-management game by SEAL & FRIENDS; personal contributions: game design, planning, and project management. [Official Taipei awards](https://2019.spaceappschallenge.org/locations/taipei/)｜[NASA project page](https://2019.spaceappschallenge.org/challenges/stars/and-away/teams/seal-friends/project/)
 - 2019｜NCTU Seed Fund Entrepreneurship Competition｜Final-round award of NT$100,000｜Blockchain-based digital education information-sharing platform.
 - 2019｜IoT Hackathon Entrepreneurship Competition｜Finalist｜Accessible social space for smart-wheelchair users.
 

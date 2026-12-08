@@ -20,13 +20,13 @@ Website: [atlas-home](https://atlasforcn.github.io/atlas-home/)
 - 2022.12-2026.06｜國家太空中心｜立方衛星計畫室技術專案管理｜負責任務時程、週期、技術討論與跨單位協調。
 - 2020.08-｜星希科技有限公司｜創辦人｜持續營運太空教育、衛星技術、無線電、物聯網與資安教育服務。
 - 2020-2021｜星達資本｜教育產業研究員實習｜進行教育產業評估、業者訪談、市場分析與專案報告。
-- 2020｜國家太空中心｜專案實習生｜設計並管理 6U 立方衛星嵌入式系統專案，負責專案管理與成果報告。
+- 2020｜國家太空中心｜專案實習生｜負責 6U 立方衛星軟體狀態機設計與系統工程管理。
 - 2018.03-2018.07｜Azuro Republic｜時尚首飾品牌實習｜協助數位流量、Pinterest 內容與 OEM / ODM 商務開發。
 
 ## 授課、演講與主持
 
 - 2025｜史瓦帝尼數位韌性與資安工作坊｜講師（英文授課）／專題講者｜赴史瓦帝尼擔任講師，於五天工作坊中以英文講授六堂課。
-- 2025｜TEDx｜英語講者｜以「我想成為一個太空人」為主題進行英文分享。
+- 2025｜[TEDxYouth@IBSH](https://www.youtube.com/watch?v=3X5ECeZXN1E)｜講者｜分享題目為 “You're Either an Astronaut or Just Another Screw in Society”。
 - 2025｜HITCON｜Lightning Talk 主持人｜擔任閃電秀主持人。
 - 2024｜HITCON CMT｜總召集人｜開閉幕主持、閃電講主持。
 - 2024｜ISPAC｜研討會顧問｜協助學生火箭推進與標準化相關分享。
@@ -52,9 +52,9 @@ Website: [atlas-home](https://atlasforcn.github.io/atlas-home/)
 
 ## 專案與研究方向
 
-### 6U 立方衛星嵌入式系統專題
+### 6U 立方衛星軟體狀態機設計專題
 
-在大學專題階段參與 6U 立方衛星的嵌入式系統模式設計，工作包括狀態機、操作模式、功能管理、需求釐清與專案管理。
+在大學專題階段負責 6U 立方衛星軟體狀態機設計與系統工程管理。
 
 其他教授接續推進專題，後來發展為旺來衛星（ONGLAISAT）。
 
@@ -69,20 +69,20 @@ Website: [atlas-home](https://atlasforcn.github.io/atlas-home/)
 
 ### 開發、太空與跨域競賽
 
-- 2026｜NASA 黑客松｜鼓勵獎｜—
+- 2026｜NASA Space Apps Challenge 高雄場｜鼓勵獎｜Seal and Friends 團隊火星地圖與火星定位系統（依本人提供的作品描述，非正式專案名稱）。[NASA 團隊與挑戰頁](https://www.spaceappschallenge.org/2026/find-a-team/seal-and-friends1/)
 - 2025｜新竹政策黑客松｜第三名｜市民事件回報系統，結合地圖與 AI 問答輔助民眾描述問題。
 - 2023｜ETHTaipei｜Gnosis 金牌、PSE 特別獎｜StatVoting，零知識證明區塊鏈投票機制。
 - 2023｜NASA 黑客松｜女力獎｜太空殖民地建設管理策略遊戲。
 - 2023｜臺灣海洋治理國際研討會｜海洋工程組論文獎第三名（共同作者）｜與蔡秀吉等隊友共同完成 *The Development and Prospect of O-RAN Integrated LEO Satellite Communication System for Marine Vessel*。[論文與作者資料](https://www.researchgate.net/publication/369358314_The_Development_and_Prospect_of_O-RAN_Integrated_LEO_Satellite_Communication_System_for_Marine_Vessel)
 - 2022｜大專優秀青年｜獲選｜因公共服務與社會參與獲選。
 - 2022｜對話機器人設計大賽｜第三名｜LLM 為底的人工智慧陪伴系統。
-- 2022｜NASA 黑客松｜聯發科特別獎｜Variable star 模擬與觀測。
+- 2022｜NASA Space Apps Challenge｜聯發科 MediaTek Better Future Award｜Seal and Friends 團隊「StarGazer 2022」變星模擬與觀測遊戲；本人負責遊戲設計、規劃與專案管理。[獲獎公告](https://www.csie.ncku.edu.tw/media/post/files/%E7%8D%B2%E7%8D%8E%E5%85%AC%E5%91%8A.pdf)｜[NASA 專案頁](https://2022.spaceappschallenge.org/challenges/2022-challenges/twinkle-twinkle-little-star/teams/seal-and-friends/)
 - 2021｜iCASE 立方衛星設計競賽｜冠軍｜立方衛星重力場探勘任務設計。
-- 2020｜NASA 黑客松｜女力獎｜火星通訊與環境探索遊戲。
-- 2019｜iGEM 國際基因工程競賽｜團隊金牌｜E.Phoenix 自毀細胞輻射探測機制。[官方獎項名單](https://competition.igem.org/results/2019?tab=medals)
+- 2020｜NASA Space Apps Challenge｜女力獎｜Space Seal 團隊「PING: MARTAINS」火星通訊遊戲。[NASA 團隊與專案頁](https://2020.spaceappschallenge.org/challenges/connect/can-you-hear-me-now/teams/space-seal/)
+- 2019｜iGEM 國際基因工程競賽｜NCTU_Formosa 團隊金牌｜E. Phoenix，「合成生物學致突變物感測系統」。[官方獎項名單](https://competition.igem.org/results/2019?tab=medals)｜[2019 大會手冊](https://static.igem.org/mediawiki/2019/5/58/2019_booklet.pdf#page=143)
 - 2019｜AIOT 物聯網競賽｜第二名、傑出簡報獎｜智慧停車路樁 RFID 物聯網平台。
 - 2019｜中華電信梅竹黑客松｜第三名｜居家照護穿戴裝置資訊平台。
-- 2019｜NASA 黑客松｜羽澤光電特別獎｜韋伯望遠鏡管理遊戲。
+- 2019｜NASA Space Apps Challenge｜羽澤光電（WinGlobal）特別獎｜SEAL & FRIENDS 團隊「Webb With We」詹姆斯韋伯太空望遠鏡計畫管理遊戲；本人負責遊戲設計、規劃與專案管理。[台北場官方獎項](https://2019.spaceappschallenge.org/locations/taipei/)｜[NASA 專案頁](https://2019.spaceappschallenge.org/challenges/stars/and-away/teams/seal-friends/project/)
 - 2019｜交大種子基金創業競賽｜複賽獎金十萬元｜區塊鏈數位教育資訊共享平台。
 - 2019｜物聯網黑客松創業競賽｜決賽｜智慧輪椅無障礙使用者交友場域。
 
